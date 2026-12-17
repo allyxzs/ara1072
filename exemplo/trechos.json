@@ -1,0 +1,124 @@
+{
+  "segments": [
+    {
+      "highway": "ROD-101",
+      "region": "Southeast",
+      "state": "SP",
+      "km_start": 0,
+      "km_end": 84,
+      "place": "Porto Azul",
+      "place_type": "city",
+      "pavement": "paved"
+    },
+    {
+      "highway": "ROD-101",
+      "region": "Southeast",
+      "state": "SP",
+      "km_start": 84,
+      "km_end": 160,
+      "place": "Serra Alta",
+      "place_type": "lookout",
+      "pavement": "paved"
+    },
+    {
+      "highway": "ROD-101",
+      "region": "Southeast",
+      "state": "RJ",
+      "km_start": 210,
+      "km_end": 318,
+      "place": "Baía Clara",
+      "place_type": "fuel",
+      "pavement": "concrete"
+    },
+    {
+      "highway": "ROD-101",
+      "region": "Southeast",
+      "state": "RJ",
+      "km_start": 318,
+      "km_end": 402,
+      "place": "Vale do Farol",
+      "place_type": "toll",
+      "pavement": "concrete"
+    },
+    {
+      "highway": "ROD-116",
+      "region": "South",
+      "state": "PR",
+      "km_start": 0,
+      "km_end": 96,
+      "place": "Campo Verde",
+      "place_type": "city",
+      "pavement": "paved"
+    },
+    {
+      "highway": "ROD-116",
+      "region": "South",
+      "state": "PR",
+      "km_start": 96,
+      "km_end": 188,
+      "place": "Mirante do Pinheiro",
+      "place_type": "lookout",
+      "pavement": "gravel"
+    },
+    {
+      "highway": "ROD-116",
+      "region": "South",
+      "state": "SC",
+      "km_start": 188,
+      "km_end": 260,
+      "place": "Rio Manso",
+      "place_type": "rest",
+      "pavement": "paved"
+    },
+    {
+      "highway": "ROD-040",
+      "region": "Central-West",
+      "state": "GO",
+      "km_start": 12,
+      "km_end": 110,
+      "place": "Planalto Novo",
+      "place_type": "fuel",
+      "pavement": "paved"
+    },
+    {
+      "highway": "ROD-040",
+      "region": "Southeast",
+      "state": "MG",
+      "km_start": 110,
+      "km_end": 196,
+      "place": "Ouro Velho",
+      "place_type": "city",
+      "pavement": "concrete"
+    },
+    {
+      "highway": "ROD-040",
+      "region": "Southeast",
+      "state": "MG",
+      "km_start": 196,
+      "km_end": 244,
+      "place": "Pedra Lisa",
+      "place_type": "junction",
+      "pavement": "gravel"
+    },
+    {
+      "highway": "ROD-230",
+      "region": "Northeast",
+      "state": "BA",
+      "km_start": 0,
+      "km_end": 72,
+      "place": "Costa Serena",
+      "place_type": "city",
+      "pavement": "paved"
+    },
+    {
+      "highway": "ROD-230",
+      "region": "Northeast",
+      "state": "BA",
+      "km_start": 72,
+      "km_end": 130,
+      "place": "Duna Branca",
+      "place_type": "lookout",
+      "pavement": "dirt"
+    }
+  ]
+}
