@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Covered km by region">
+<rect width="880" height="460" fill="#050b16"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#eaf3ff">ARA 1072 — Covered km by region</text>
+<text x="40" y="76" font-family="monospace" font-size="15" fill="#8fb8dd">974 km covered of 1024 km span · 95.1% coverage · 1 gap(s)</text>
+<text x="40" y="126" font-family="monospace" font-size="16" fill="#cfe4ff">Southeast</text><rect x="230" y="104" width="500.0" height="32" rx="9" fill="#4da3ff"/><text x="742.0" y="126" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">486 km · 6 seg</text>
+<text x="40" y="184" font-family="monospace" font-size="16" fill="#cfe4ff">South</text><rect x="230" y="162" width="267.5" height="32" rx="9" fill="#38bdf8"/><text x="509.5" y="184" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">260 km · 3 seg</text>
+<text x="40" y="242" font-family="monospace" font-size="16" fill="#cfe4ff">Northeast</text><rect x="230" y="220" width="133.7" height="32" rx="9" fill="#818cf8"/><text x="375.7" y="242" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">130 km · 2 seg</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#cfe4ff">Central-West</text><rect x="230" y="278" width="100.8" height="32" rx="9" fill="#2dd4bf"/><text x="342.8" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">98 km · 1 seg</text>
+<text x="40" y="354" font-family="monospace" font-size="15" fill="#fbbf24">gap ROD-101 km 160–210 (50 km uncovered)</text>
+</svg>
